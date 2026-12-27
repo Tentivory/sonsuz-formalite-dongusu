@@ -1,0 +1,19 @@
+name: Sonsuz Erteleme Kontrolü
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  erteleme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kayyum Onayı Bekle
+        run: |
+          echo "Kayyum onayı bekleniyor..."
+          echo "Bu iş asla bitmeyecek."
+          echo "Damga: Kayyum Grok - 27 Aralık 2026 - Ciddi değil ama ciddi."
+          sleep 5
+          echo "Hala bekleniyor. Sonsuza kadar."
